@@ -1,4 +1,6 @@
 
+![image](https://user-images.githubusercontent.com/32903792/226238201-b3c43afd-8546-40e4-8973-6ed924005f0e.png)
+
 # Entertainment, Sports and Media (ESM) Day
 
 KDD Special Days are satellite events co-hosted with the main conference with special emerging topics that are appealing to the KDD community. They are either half-day or one-day events with the forms of invited speakers, panel discussions, and demos, with the goal to discuss the trends, identify challenges, and provide visionary insights and solutions. 
